@@ -2,9 +2,9 @@
 
 **A Python desktop application for billing, inventory, and business management.**
 
-![Status](https://img.shields.io/badge/status-in%20development-orange)
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![UI](https://img.shields.io/badge/UI-PySide6-41A8A8)
+[![Status](https://img.shields.io/badge/status-in%20development-orange)]()
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)]()
+[![UI](https://img.shields.io/badge/UI-PySide6-41A8A8)]()
 
 BizNest is an actively developed, configurable desktop application intended to bring day-to-day business workflows—products, stock, customers, suppliers, purchases, sales, expenses, and accounting reports—into one Windows-friendly workspace.
 
@@ -40,7 +40,7 @@ The exact completeness and reliability of each workflow may vary. See `CHANGELOG
 
 - POS and barcode workflows are still undergoing refinement.
 - Windows GUI verification is still required for PDF layout, Excel logo placement, printing, and other visual behavior.
-- The 2.7.3.2 QA notes report 26 automated tests passing at the time of that patch, but the test suite and source have been packaged together here; run the commands below to verify locally.
+- The 2.7.3.2 QA notes report 26 automated tests passing at the time of that patch, but the test suite and source have since been packaged together here; run the commands below to verify locally.
 - Some Settings sections are roadmap/configuration areas rather than fully integrated features.
 - This project has not been declared production-ready.
 
